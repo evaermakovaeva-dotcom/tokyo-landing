@@ -238,3 +238,85 @@ a:hover{
 a:hover:after{
   width: 100%;
 }
+/* Шапка: та же левая линия, что у текста в основных блоках */
+header {
+    justify-content: flex-start;
+    padding: 0 calc(5% + 66px);
+    font-size: 24px;
+}
+
+/* Первый экран и «Технологии и плотность» */
+#s1,
+#s7 {
+    border: none;
+}
+
+#s1 {
+    align-items: center;
+    gap: 32px;
+}
+
+#s1 img {
+    width: 55%;
+    height: auto;
+}
+
+.intro h1 {
+    margin: 0 0 24px;
+    font-size: clamp(32px, 4vw, 56px);
+    line-height: 1.1;
+    font-weight: normal;
+}
+
+.intro p,
+#s7 .textchainge {
+    margin: 0;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+#s7 .from-here {
+    margin-top: 0;
+    text-align: left;
+}
+
+#s7 .from-here > p {
+    margin: 0 0 24px;
+    font-size: clamp(30px, 4vw, 48px);
+    line-height: 1.1;
+}
+
+#s7 .textch2 {
+    margin-top: 24px;
+    font-size: 26px;
+}
+
+/* «Здания, ставшие символами города» */
+#s8 {
+    font-size: clamp(30px, 4vw, 48px);
+}
+
+#s9 {
+    height: auto;
+    gap: 8px;
+    align-items: stretch;
+}
+
+#s9 .from-here2,
+#s9 .spisok {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 24px;
+    height: auto;
+    padding: 14px 16px;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+#s9 .from-here2 {
+    font-weight: bold;
+}
+
+#s9 p {
+    margin: 0;
+}
