@@ -257,7 +257,8 @@ header {
 }
 
 #s1 img {
-    width: 55%;
+    width: 38%;
+    max-width: 420px;
     height: auto;
 }
 
