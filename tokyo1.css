@@ -321,3 +321,10 @@ header {
 #s9 p {
     margin: 0;
 }
+#s4 img {
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    margin: 0 auto;
+}
