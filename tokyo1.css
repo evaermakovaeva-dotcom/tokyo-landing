@@ -333,4 +333,76 @@ header {
     background-color: #1C1C1C;
     padding: 24px 50px;
 }
+/* Заголовки лендинга */
+h1, h2, h3, h4, h5, h6,
+#s2 > p:first-child,
+#s5 > p:first-child,
+#s7 .from-here > p:first-child,
+#s8,
+#s10 .from-here > p:first-child {
+    font-family: "Zen Old Mincho", Georgia, serif;
+}
+
+/* Первый экран */
+#s1 {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(24px, 4vw, 52px);
+    height: auto;
+    padding-top: 0;
+    padding-bottom: 32px;
+    border: none;
+}
+
+#s1 .intro h1 {
+    margin: 0 0 28px;
+    font-size: clamp(30px, 4.5vw, 58px);
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: 0.04em;
+}
+
+#s1 .intro h1 span {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 1.55em;
+}
+
+#s1 .intro-number {
+    margin: 0 0 32px;
+    color: #A38B63;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+#s1 .intro-description {
+    margin: 0;
+    max-width: 440px;
+    color: #555;
+    font-size: clamp(16px, 1.7vw, 20px);
+    line-height: 1.5;
+}
+
+#s1 img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: clamp(360px, 60vw, 620px);
+    margin: 0;
+    object-fit: cover;
+    object-position: center;
+}
+
+@media (max-width: 760px) {
+    #s1 {
+        grid-template-columns: 1fr;
+        padding: 16px 12px 28px;
+    }
+
+    #s1 img {
+        height: min(110vw, 480px);
+    }
+}
 
