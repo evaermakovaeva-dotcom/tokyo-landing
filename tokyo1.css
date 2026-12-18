@@ -1,0 +1,240 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+	background-color: #F7F5F1;
+}
+header {
+	
+    height: 70px;
+    background-color: #1C1C1C ;
+    box-sizing: border-box;
+    color: #A38B63;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 calc(50% - 600px);
+    font-size: 30px;
+}
+footer {
+    height: 70px;
+    box-sizing: border-box;
+    color: #A38B63;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 calc(50% - 600px);
+}
+main {
+    min-height: calc(100vh - 140px);
+    padding: 50px calc(50% - 600px);
+    box-sizing: border-box;
+}
+section {
+    padding: 50px calc(50% - 600px);
+}
+
+
+
+
+#s1 {
+	border-left: 2px solid #333;
+    border-right: 2px solid #333;
+    position: relative;
+    height: calc(100vh - 10%);
+    padding-right: 50px;
+	padding-left : 50px;
+	display: flex;
+	flex-direction: row;
+    font-size:70px;
+}
+#s2 {
+	border-top: 2px solid #333;
+    position: relative;
+    height: calc(100vh - 10%);
+    padding-right: 50px;
+	padding-left : 50px;
+	font-size:70px;
+	padding-bottom: 0;
+}
+#s3 {
+	border-top: 2px solid #333;
+    position: relative;
+    height: calc(100vh - 10%);
+    padding-right: 50px;
+	padding-left : 50px;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	text-align:justify;
+	font-size:20px;
+	gap: 50px;
+}
+#s4 {
+	border: 2px solid #333;
+    position: relative;
+    padding-right: 50px;
+	padding-left : 50px;
+	display: flex;
+	align-items: center;
+}
+#s5 {
+    position: relative;
+    height: calc(100vh - 10%);
+    padding-right: 50px;
+	padding-left : 50px;
+	display: flex;
+	flex-direction:column;
+	align-items: left;
+	font-size:70px;
+	gap: 50px;
+}
+#s6 {
+	border-top: 2px solid #333;
+	border-bottom: 2px solid #333;
+    height: calc(100vh - 10%);
+    padding-right: 50px;
+	padding-left : 50px;
+	display: flex;
+	flex-direction: row;
+	text-align:justify;
+	font-size:20px;
+	gap: 50px;
+}
+#s7 {
+	border-left: 2px solid #333;
+    border-right: 2px solid #333;
+    position: relative;
+    height: calc(100vh - 10%);
+    padding-right: 50px;
+	padding-left : 50px;
+	display: flex;
+	flex-direction: row;
+    font-size:70px;
+	gap: 50px;
+}
+#s8 {
+    position: relative;
+    height: calc(100vh - 10%);
+    padding-right: 50px;
+	padding-left : 50px;
+	display: flex;
+	flex-direction: row;
+    font-size:70px;
+	gap: 50px;
+}
+#s9 {
+	border: 2px solid #333;
+    position: relative;
+    height: calc(100vh - 10%);
+    padding-right: 50px;
+	padding-left : 50px;
+	display: flex;
+	flex-direction: column;
+    font-size:40px;
+	gap: 50px;
+	align-items: justify;
+}
+#s10 {
+	border-bottom: 2px solid #333;
+    position: relative;
+    height: calc(100vh - 10%);
+    padding-right: 50px;
+	padding-left : 50px;
+	display: flex;
+	flex-direction: row;
+    font-size:70px;
+	gap: 50px;
+}
+
+
+
+
+
+
+
+
+
+
+.spisok {
+	display: flex;
+	flex-direction: row;
+	height: calc(100vh - 10%);
+	background-color: white;
+	font-size:30px;
+	gap: 35%;
+}
+.from-here {
+  margin-top: -80px;
+  display: flex;
+  flex-direction: column; 
+  text-align:justify;
+} 
+.from-here2 {
+	padding-left : 10%;
+	display: flex;
+	flex-direction: row;
+	gap: 70%;
+	font-size:30px;
+} 
+.textchainge {
+	font-size:20px;
+}
+.textchainge2 {
+	font-size:20px;
+	margin-top: 50px;
+}
+.textch2 {
+	background-color: white;
+	margin-top: 50px;
+}
+.textch3 {
+	color: #A38B63;
+	font-size: 50px;
+}
+.container {
+  max-width: 90%;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+.btn{
+	position: relative;
+	margin-bottom: 25px;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}
+a{
+	display: block;
+	width: 200px;
+	height: 40px;
+	line-height: 40px;
+	font-size: 18px;
+	font-family: sans-serif;
+	text-decoration: none;
+	color: #333;
+	border: 2px solid #333;
+	letter-spacing: 2px;
+	text-align: center;
+	position: relative;
+	transition: all .35s;
+}
+a span{
+  position: relative;
+  z-index: 2;
+}
+a:after{
+  position: absolute;
+  content: "";
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background: #A38B63;
+  transition: all .35s;
+}
+a:hover{
+  color: #fff;
+}
+a:hover:after{
+  width: 100%;
+}
